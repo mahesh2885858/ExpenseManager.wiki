@@ -1,5 +1,3 @@
-# Internationalization Guide
-
 ## Overview
 
 ExpenseManager uses i18next for comprehensive internationalization (i18n) support, enabling the app to support multiple languages and locales. The current implementation provides a robust foundation for adding new languages and managing translations efficiently.
