@@ -1,4 +1,4 @@
-# Internationalization Guide 🌍
+# Internationalization Guide
 
 ## Overview
 
@@ -79,66 +79,6 @@ export default {
     addTransaction: "Add Transaction",
   },
   // ... more namespaces
-};
-```
-
-### 2. **Recommended Namespace Structure**
-
-```typescript
-export default {
-  // Common UI elements used across the app
-  common: {
-    save: "Save",
-    cancel: "Cancel",
-    delete: "Delete",
-    edit: "Edit",
-    loading: "Loading",
-    error: "Error",
-    success: "Success",
-  },
-
-  // Navigation-related translations
-  navigation: {
-    home: "Home",
-    transactions: "Transactions",
-    accounts: "Accounts",
-    settings: "Settings",
-  },
-
-  // Form-related translations
-  forms: {
-    validation: {
-      required: "This field is required",
-      invalidEmail: "Please enter a valid email",
-      minLength: "Minimum {{count}} characters required",
-    },
-    placeholders: {
-      name: "Enter name",
-      amount: "Enter amount",
-      description: "Enter description",
-    },
-  },
-
-  // Screen-specific translations
-  screens: {
-    home: {
-      title: "Dashboard",
-      welcomeMessage: "Welcome back, {{name}}!",
-      totalBalance: "Total Balance",
-    },
-    transactions: {
-      title: "Transactions",
-      noTransactions: "No transactions found",
-      addTransaction: "Add Transaction",
-    },
-  },
-
-  // Error messages
-  errors: {
-    network: "Network connection error",
-    generic: "Something went wrong",
-    notFound: "Item not found",
-  },
 };
 ```
 
@@ -347,28 +287,7 @@ const { t } = useTranslation();
 <Text>{t("user.profile.settings.privacy")}</Text>;
 ```
 
-### 2. **Array Translations**
-
-```typescript
-// Translation file
-export default {
-  weekdays: [
-    "Monday",
-    "Tuesday",
-    "Wednesday",
-    "Thursday",
-    "Friday",
-    "Saturday",
-    "Sunday",
-  ],
-};
-
-// Usage
-const { t } = useTranslation();
-const weekday = t("weekdays.0"); // 'Monday'
-```
-
-### 3. **Context-based Translations**
+### 2. **Context-based Translations**
 
 ```typescript
 // Translation file
@@ -384,32 +303,6 @@ const gender = "female";
 <Button>{t("button", { context: gender })}</Button>;
 ```
 
-### 4. **Date and Number Formatting**
-
-```tsx
-import { format } from "date-fns";
-import { enUS, es } from "date-fns/locale";
-
-const FormattedDate = ({ date }: { date: Date }) => {
-  const { i18n } = useTranslation();
-  const locale = i18n.language === "es" ? es : enUS;
-
-  return <Text>{format(date, "PPP", { locale })}</Text>;
-};
-
-// For numbers
-const FormattedCurrency = ({ amount }: { amount: number }) => {
-  const { i18n } = useTranslation();
-
-  const formatter = new Intl.NumberFormat(i18n.language, {
-    style: "currency",
-    currency: "USD",
-  });
-
-  return <Text>{formatter.format(amount)}</Text>;
-};
-```
-
 ## Best Practices
 
 ### 1. **Key Naming Conventions**
@@ -418,32 +311,6 @@ const FormattedCurrency = ({ amount }: { amount: number }) => {
 - Use dot notation for nesting: `user.profile.name`
 - Use descriptive names: `errorInvalidEmail` instead of `error1`
 - Group related translations: `forms.validation.required`
-
-### 2. **Translation Organization**
-
-```typescript
-// ✅ Good: Organized by feature/context
-export default {
-  authentication: {
-    login: "Log In",
-    logout: "Log Out",
-    forgotPassword: "Forgot Password",
-  },
-  transactions: {
-    add: "Add Transaction",
-    edit: "Edit Transaction",
-    delete: "Delete Transaction",
-  },
-};
-
-// ❌ Avoid: Flat structure for large apps
-export default {
-  login: "Log In",
-  logout: "Log Out",
-  addTransaction: "Add Transaction",
-  editTransaction: "Edit Transaction",
-};
-```
 
 ### 3. **Handling Missing Translations**
 
@@ -487,26 +354,6 @@ const OptimizedComponent = () => {
 };
 ```
 
-### 5. **Testing Translations**
-
-```tsx
-// Mock i18next in tests
-import { render } from "@testing-library/react-native";
-import { I18nextProvider } from "react-i18next";
-import i18n from "i18next";
-
-const mockI18n = i18n.createInstance({
-  lng: "en",
-  resources: {
-    en: { translation: { "common.save": "Save" } },
-  },
-});
-
-const renderWithI18n = (component) => {
-  return render(<I18nextProvider i18n={mockI18n}>{component}</I18nextProvider>);
-};
-```
-
 ## Translation Workflow
 
 ### 1. **Development Process**
@@ -524,12 +371,5 @@ const renderWithI18n = (component) => {
 - **Missing Key Detection**: Monitor for missing translations
 - **Update Process**: Maintain consistency when updating text
 - **Version Control**: Track translation changes in git
-
-### 3. **Tools and Automation**
-
-- **Translation Management**: Consider tools like Lokalise, Crowdin, or Weblate
-- **Extraction Scripts**: Automate key extraction from source code
-- **Validation**: Implement checks for missing or unused keys
-- **CI/CD Integration**: Automate translation updates in build process
 
 This internationalization setup provides a solid foundation for building multilingual React Native applications with proper maintainability and scalability.
