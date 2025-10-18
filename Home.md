@@ -10,22 +10,22 @@ This wiki provides detailed guidance on all aspects of the ExpenseManager projec
 
 ### Quick Navigation
 
-| Section                                               | Description                                               | Best For                       |
-| ----------------------------------------------------- | --------------------------------------------------------- | ------------------------------ |
-| **[Project Overview](./Project-Overview.md)**         | High-level project introduction, features, and tech stack | New team members, stakeholders |
-| **[Setup Guide](./Setup-Guide.md)**                   | Complete installation and development environment setup   | Developers setting up locally  |
-| **[Project Architecture](./Project-Architecture.md)** | Detailed codebase structure and architectural decisions   | Developers, code reviewers     |
+| Section                                          | Description                                               | Best For                       |
+| ------------------------------------------------ | --------------------------------------------------------- | ------------------------------ |
+| **[Project Overview](Project-Overview)**         | High-level project introduction, features, and tech stack | New team members, stakeholders |
+| **[Setup Guide](Setup-Guide)**                   | Complete installation and development environment setup   | Developers setting up locally  |
+| **[Project Architecture](Project-Architecture)** | Detailed codebase structure and architectural decisions   | Developers, code reviewers     |
 
 ## 🎨 Development Guides
 
 ### Core Development
 
-| Section                                               | Description                                          | Best For                           |
-| ----------------------------------------------------- | ---------------------------------------------------- | ---------------------------------- |
-| **[Component Guidelines](./Component-Guidelines.md)** | Component architecture, patterns, and best practices | Frontend developers                |
-| **[Styling & Theming](./Styling-and-Theming.md)**     | Theming system, design tokens, and styling patterns  | UI/UX developers, designers        |
-| **[State Management](./State-Management.md)**         | Zustand stores, patterns, and data flow              | Developers working with app state  |
-| **[Internationalization](./Internationalization.md)** | Translation system and multi-language support        | Developers adding language support |
+| Section                                          | Description                                          | Best For                           |
+| ------------------------------------------------ | ---------------------------------------------------- | ---------------------------------- |
+| **[Component Guidelines](Component-Guidelines)** | Component architecture, patterns, and best practices | Frontend developers                |
+| **[Styling & Theming](Styling-and-Theming)**     | Theming system, design tokens, and styling patterns  | UI/UX developers, designers        |
+| **[State Management](State-Management)**         | Zustand stores, patterns, and data flow              | Developers working with app state  |
+| **[Internationalization](Internationalization)** | Translation system and multi-language support        | Developers adding language support |
 
 ## 🏗️ Architecture Highlights
 
@@ -62,15 +62,15 @@ ExpenseManager/
 
 ### 1. **First Time Setup**
 
-1. Follow the [Setup Guide](./Setup-Guide.md) for environment configuration
-2. Review [Project Architecture](./Project-Architecture.md) to understand the codebase
-3. Check [Component Guidelines](./Component-Guidelines.md) for development patterns
+1. Follow the [Setup Guide](Setup-Guide) for environment configuration
+2. Review [Project Architecture](Project-Architecture) to understand the codebase
+3. Check [Component Guidelines](Component-Guidelines) for development patterns
 
 ### 2. **Feature Development**
 
-1. Understand the [State Management](./State-Management.md) patterns
-2. Follow [Styling & Theming](./Styling-and-Theming.md) guidelines for UI consistency
-3. Add translations using the [Internationalization](./Internationalization.md) guide
+1. Understand the [State Management](State-Management) patterns
+2. Follow [Styling & Theming](Styling-and-Theming) guidelines for UI consistency
+3. Add translations using the [Internationalization](Internationalization) guide
 
 ### 3. **Code Quality**
 
@@ -122,10 +122,10 @@ When contributing to ExpenseManager:
 
 ### Quick Links
 
-- 🔧 **Setup Issues**: Check [Setup Guide](./Setup-Guide.md) troubleshooting
-- 🎨 **Styling Questions**: Review [Styling & Theming](./Styling-and-Theming.md)
-- 🏗️ **Architecture Decisions**: See [Project Architecture](./Project-Architecture.md)
-- 🌍 **Translation Help**: Follow [Internationalization](./Internationalization.md)
+- 🔧 **Setup Issues**: Check [Setup Guide](Setup-Guide) troubleshooting
+- 🎨 **Styling Questions**: Review [Styling & Theming](Styling-and-Theming)
+- 🏗️ **Architecture Decisions**: See [Project Architecture](Project-Architecture)
+- 🌍 **Translation Help**: Follow [Internationalization](Internationalization)
 
 ---
 
