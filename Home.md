@@ -31,12 +31,12 @@ This wiki provides detailed guidance on all aspects of the ExpenseManager projec
 
 ExpenseManager is built with modern React Native practices and tools:
 
-- ** TypeScript**: Full type safety across the codebase
-- ** Zustand**: Lightweight, powerful state management
-- ** Material Design 3**: Modern, adaptive UI design system
-- ** i18next**: Comprehensive internationalization support
-- ** Cross-Platform**: iOS and Android with shared codebase
-- ** Performance**: MMKV for fast local storage, optimized navigation
+- **TypeScript** : Full type safety across the codebase
+- **Zustand** : Lightweight, powerful state management
+- **Material Design 3** : Modern, adaptive UI design system
+- **i18next** : Comprehensive internationalization support
+- **Cross-Platform** : iOS and Android with shared codebase
+- **Performance** : MMKV for fast local storage, optimized navigation
 
 ## Project Structure Quick Reference
 
