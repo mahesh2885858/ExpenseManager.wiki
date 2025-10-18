@@ -1,12 +1,12 @@
-# ExpenseManager Documentation 📚
+# ExpenseManager Documentation
 
-Welcome to the comprehensive documentation for **ExpenseManager** - a modern, cross-platform expense tracking mobile application built with React Native.
+Welcome to the comprehensive documentation for **ExpenseManager** - a modern, expense tracking mobile application built with React Native.
 
-## 📖 Documentation Overview
+## Documentation Overview
 
 This wiki provides detailed guidance on all aspects of the ExpenseManager project, from initial setup to advanced development patterns. Whether you're a new contributor or an experienced developer, these guides will help you understand and work effectively with the codebase.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Quick Navigation
 
@@ -16,7 +16,7 @@ This wiki provides detailed guidance on all aspects of the ExpenseManager projec
 | **[Setup Guide](Setup-Guide)**                   | Complete installation and development environment setup   | Developers setting up locally  |
 | **[Project Architecture](Project-Architecture)** | Detailed codebase structure and architectural decisions   | Developers, code reviewers     |
 
-## 🎨 Development Guides
+## Development Guides
 
 ### Core Development
 
@@ -27,18 +27,18 @@ This wiki provides detailed guidance on all aspects of the ExpenseManager projec
 | **[State Management](State-Management)**         | Zustand stores, patterns, and data flow              | Developers working with app state  |
 | **[Internationalization](Internationalization)** | Translation system and multi-language support        | Developers adding language support |
 
-## 🏗️ Architecture Highlights
+## Architecture Highlights
 
 ExpenseManager is built with modern React Native practices and tools:
 
-- **🎯 TypeScript**: Full type safety across the codebase
-- **🏪 Zustand**: Lightweight, powerful state management
-- **🎨 Material Design 3**: Modern, adaptive UI design system
-- **🌍 i18next**: Comprehensive internationalization support
-- **📱 Cross-Platform**: iOS and Android with shared codebase
-- **⚡ Performance**: MMKV for fast local storage, optimized navigation
+- ** TypeScript**: Full type safety across the codebase
+- ** Zustand**: Lightweight, powerful state management
+- ** Material Design 3**: Modern, adaptive UI design system
+- ** i18next**: Comprehensive internationalization support
+- ** Cross-Platform**: iOS and Android with shared codebase
+- ** Performance**: MMKV for fast local storage, optimized navigation
 
-## 📁 Project Structure Quick Reference
+## Project Structure Quick Reference
 
 ```
 ExpenseManager/
@@ -58,7 +58,7 @@ ExpenseManager/
 └── assets/            # Static assets
 ```
 
-## 🛠️ Development Workflow
+## Development Workflow
 
 ### 1. **First Time Setup**
 
@@ -80,7 +80,7 @@ ExpenseManager/
 - Maintain theme consistency
 - Add appropriate translations
 
-## 🎯 Key Features
+## Key Features
 
 ### Current Implementation
 
@@ -93,11 +93,10 @@ ExpenseManager/
 
 ### Architecture Ready For
 
-- 🔄 **Transaction Management**: Add, edit, delete transactions
-- 📊 **Analytics & Reports**: Expense insights and visualizations
-- 📸 **Receipt Capture**: Camera integration for receipt scanning
-- 🔄 **Data Sync**: Cloud synchronization capabilities
-- 📱 **Enhanced UI**: Additional screens and interactions
+- **Transaction Management**: Add, edit, delete transactions
+- **Analytics & Reports**: Expense insights and visualizations
+- **Receipt Capture**: Camera integration for attaching receipt to a transaction
+- **Enhanced UI**: Additional screens and interactions
 
 ## 🤝 Contributing
 
@@ -110,8 +109,6 @@ When contributing to ExpenseManager:
 5. **Testing**: Add tests for new functionality
 6. **Translations**: Add translation keys for user-facing text
 
-## 📞 Support & Resources
-
 ### Development Resources
 
 - **React Native Docs**: [reactnative.dev](https://reactnative.dev)
@@ -122,11 +119,11 @@ When contributing to ExpenseManager:
 
 ### Quick Links
 
-- 🔧 **Setup Issues**: Check [Setup Guide](Setup-Guide) troubleshooting
-- 🎨 **Styling Questions**: Review [Styling & Theming](Styling-and-Theming)
-- 🏗️ **Architecture Decisions**: See [Project Architecture](Project-Architecture)
-- 🌍 **Translation Help**: Follow [Internationalization](Internationalization)
+- **Setup Issues**: Check [Setup Guide](Setup-Guide) troubleshooting
+- **Styling Questions**: Review [Styling & Theming](Styling-and-Theming)
+- **Architecture Decisions**: See [Project Architecture](Project-Architecture)
+- **Translation Help**: Follow [Internationalization](Internationalization)
 
 ---
 
-**Happy coding!** 🚀 This documentation is designed to help you be productive quickly while maintaining code quality and consistency across the ExpenseManager project.
+**Happy coding!**
