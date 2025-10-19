@@ -1,4 +1,4 @@
-# Project Architecture 🏗️
+# Project Architecture
 
 ## Overview
 
@@ -231,26 +231,6 @@ declare global {
 - **Zustand**: Lightweight, performant state management
 - **Store Separation**: Feature-based store organization
 - **Persistence**: Selective state persistence
-
-## Performance Considerations
-
-### 1. **Bundle Optimization**
-
-- Tree-shakeable imports
-- Lazy loading of heavy components
-- Optimized asset loading
-
-### 2. **Render Optimization**
-
-- Zustand's selector pattern for targeted re-renders
-- React.memo for expensive components
-- Efficient FlatList implementations
-
-### 3. **Storage Performance**
-
-- MMKV for synchronous, fast storage operations
-- Minimal data serialization/deserialization
-- Efficient state updates
 
 ## Scalability Features
 
