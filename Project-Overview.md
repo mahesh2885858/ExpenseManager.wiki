@@ -1,8 +1,8 @@
-# ExpenseManager - Project Overview 💰
+# ExpenseManager - Project Overview
 
 ## Introduction
 
-ExpenseManager is a modern, cross-platform mobile application built with React Native that helps users manage their finances efficiently. The app features a clean, intuitive interface with comprehensive expense tracking capabilities, account management, and a robust theming system.
+ExpenseManager is a modern, mobile application built with React Native that helps users manage their finances efficiently. The app features a clean, intuitive interface with comprehensive expense tracking capabilities, account management, and a robust theming system.
 
 ## Key Features
 
@@ -65,7 +65,7 @@ ExpenseManager is a modern, cross-platform mobile application built with React N
 3. **Accessibility**: Support for various devices and accessibility features
 4. **Scalability**: Modular architecture for easy feature additions
 5. **Maintainability**: Clean, well-documented codebase
-6. **Cross-platform**: Consistent experience on iOS and Android
+6. **Cross-platform**: Consistent experience on iOS(still in dev) and Android
 
 ## Getting Started
 

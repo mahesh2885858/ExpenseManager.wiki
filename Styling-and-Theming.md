@@ -245,44 +245,6 @@ const ThemedComponent = () => {
 };
 ```
 
-## Material Design 3 Components
-
-### 1. **Button Variants**
-
-```tsx
-import { Button } from 'react-native-paper';
-
-// Primary button (filled)
-<Button mode="contained">Primary Action</Button>
-
-// Secondary button (outlined)
-<Button mode="outlined">Secondary Action</Button>
-
-// Text button
-<Button mode="text">Text Action</Button>
-
-// Elevated button
-<Button mode="elevated">Elevated Action</Button>
-```
-
-### 2. **Surface Components**
-
-```tsx
-import { Card, Surface } from 'react-native-paper';
-
-// Card with elevation
-<Card>
-  <Card.Content>
-    {/* Content */}
-  </Card.Content>
-</Card>
-
-// Custom surface
-<Surface elevation={2} style={{ padding: spacing.md }}>
-  {/* Content */}
-</Surface>
-```
-
 ## Custom Component Styling
 
 ### 1. **PressableWithFeedback Component**
@@ -386,12 +348,6 @@ const adaptiveTextSize = width > 400 ? textSize.lg : textSize.md;
 - Extend theme types when adding custom colors
 - Use the `useAppTheme` hook for type-safe theme access
 - Follow Material Design 3 guidelines for component styling
-
-### 4. **Performance Considerations**
-
-- Memoize complex style calculations
-- Use StyleSheet.create for static styles
-- Minimize theme-dependent re-renders
 
 ## Extending the Theme
 
